@@ -1,0 +1,67 @@
+.keyword {
+    background-color: blue;
+    position: relative;
+    cursor: pointer;
+}
+
+.tooltip {
+    background-color: azure;
+    position: absolute;
+    top: -20px;
+    left: 0;
+    width: 300px;
+    display: none;
+}
+
+.tooltip-trigger:hover .tooltip {
+    display: block;
+}
+
+.course {
+    background-color: aquamarine;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    position: relative;
+}
+
+.details {
+    background-color: azure;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    opacity: .8;
+    display: none;
+}
+
+.details-trigger:hover .details {
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    gap: 15px;
+}
+
+.drop-down {
+    background-color: aqua;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: none;
+    box-shadow: 12px 12px 14px rgba(200, 0, 200, 0.5);
+}
+
+.drop-down-trigger {
+    position: relative;
+}
+
+.drop-down-trigger:hover .drop-down {
+    display: block;
+}
